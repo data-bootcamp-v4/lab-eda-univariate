@@ -5,6 +5,16 @@
 **Dataset**: This lab utilizes the [Amazon UK product dataset](https://www.kaggle.com/datasets/asaniczka/uk-optimal-product-price-prediction/)
 which provides information on product categories, brands, prices, ratings, and more from from Amazon UK. You'll need to download it to start working with it.
 
+### Python environment (Jupyter)
+
+Install dependencies into a project virtual environment rather than the system-managed Python:
+
+```powershell
+uv venv .venv
+uv pip install --python .venv\Scripts\python.exe -r requirements.txt
+```
+
+In VS Code, choose the `.venv` Python environment as the notebook kernel (use **Select Kernel** in the notebook's top-right corner), then restart the kernel and run the cells. This avoids the externally-managed-environment error from installing into the system Python.
 
 ---
 
